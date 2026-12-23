@@ -1,0 +1,14 @@
+on: push 
+jobs: 
+  my_first_job: 
+    runs-on: ubuntu-latest 
+    steps:
+      - name: test-runner1
+        run: echo "Hello World1"
+
+  my_second_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test-runner2
+        run: echo "Hello World2"
+        
