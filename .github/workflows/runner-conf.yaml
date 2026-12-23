@@ -1,4 +1,17 @@
-on: push 
+on: 
+  workflow_dispatch:
+     inputs:
+       name: 
+         description: 'Name of the person to greet'
+         required: true
+       
+       ip_address:
+         description: 'IP address of the machine to greet'
+         required: false
+        
+
+    
+
 jobs: 
   my_first_job: 
     runs-on: anwr1
@@ -6,7 +19,8 @@ jobs:
       - name: test-runner1
         run: echo "Hello World1"
       - run: env
-      
+      - run: echo "${GITHUB_SERVER_URL}"
+
 
   my_second_job:
     runs-on: ubuntu-latest
