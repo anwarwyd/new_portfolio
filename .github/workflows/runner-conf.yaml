@@ -5,9 +5,12 @@ jobs:
     steps:
       - name: test-runner1
         run: echo "Hello World1"
+      - run: env
+      
 
   my_second_job:
     runs-on: ubuntu-latest
     steps:
       - name: test-runner2
         run: echo "Hello World2"
+
